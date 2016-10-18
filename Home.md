@@ -3,7 +3,7 @@
 This project was created as a part of course [FI:PA165 Enterprise Java applications](https://is.muni.cz/auth/predmet/fi/podzim2016/PA165) on Masaryk University, Brno, Czech Republic.
 
 ##Collaborators:
-* [Jan Grundmann](https://github.com/???)
+* [Jan Grundmann](https://github.com/jangrundmann)
 * [Adam Laurenčík](https://github.com/adamlaurencik)
 * [Petra Ondřejková](https://github.com/ondrejkova)
 * [Martin Styk](https://github.com/martinstyk)
