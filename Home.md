@@ -10,7 +10,7 @@ This project was created as a part of course [FI:PA165 Enterprise Java applicati
 
 ##Official assignment
 
-System bude evidovat seznam uzivatelu a sportovnich aktivit, ktere uzivatel muze provozovat. Kazda sportovni aktivita vyzaduje ruzne energeticke vydaje. Ty zalezi na vice udajich, zejmena na vaze jedince, veku i pohlavi. Tabulky energetickych vydaju lze nalezt na internetu (napr. http://www.nutristrategy.com/activitylist.htm). System bude zaznamenavat kazdou aktivitu, cas kdy byla provozovana, dobu trvani, spalene kalorie a delku trasy (v pripade ze se jedna o aktivitu, kde se delka trasy da merit - beh, jizda na kole...)
+System bude evidovat seznam uzivatelu / tymu a sportovnich aktivit, ktere uzivatel muze provozovat. Kazda sportovni aktivita vyzaduje ruzne energeticke vydaje. Ty zalezi na vice udajich, zejmena na vaze jedince, veku i pohlavi. Systém pro výpočet těchto hodnot využívá vzorec zveřejněný na http://www.shapesense.com/fitness-exercise/calculators/activity-based-calorie-burn-calculator.aspx. System bude zaznamenavat kazdou aktivitu, cas kdy byla provozovana a spalene kalorie.
 
 ### Use case diagram
 TBD
