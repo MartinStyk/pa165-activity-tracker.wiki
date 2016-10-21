@@ -15,4 +15,4 @@ System bude evidovat seznam uzivatelu / tymu a sportovnich aktivit, ktere uzivat
 ### Use case diagram
 TBD
 ### Entities class diagram
-TBD
+![Class diagram](pa165-activity-tracker/Class diagram.jpg)
